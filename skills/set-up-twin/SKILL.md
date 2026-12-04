@@ -11,7 +11,7 @@ Help the owner use their own agent to set up and maintain syntwin. Resume existi
 
 Use the syntwin connector provided by the host. The regular MCP endpoint is https://backend.syntwin.ai/api/mcp. The internal admin MCP is not a user connection.
 
-If tools are missing, guide the owner through installation and OAuth using https://syntwin.ai/docs/how-to/connect-external-tools/. The plugin packages the workflow skills; a manual MCP connection can use this process too. Do not claim the marketplace listing is live without checking. Never ask for passwords, API keys, or tokens in chat.
+If tools are missing, guide the owner through installation and OAuth using https://syntwin.ai/docs/how-to/connect-claude-and-chatgpt/. The plugin packages the workflow skills; a manual MCP connection can use this process too. Do not claim the marketplace listing is live without checking. Never ask for passwords, API keys, or tokens in chat.
 
 Call `get_workspace`, `get_settings`, and `get_profile`. Name the workspace in one plain sentence, such as "I'm working in your workspace Test", and leave out roles, environments and permissions. Only if the owner says it's the wrong one, or it can't be the one they mean, explain that they reconnect syntwin in their app and pick the right workspace there. A prompt cannot switch the existing connection's workspace.
 
