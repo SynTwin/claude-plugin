@@ -42,6 +42,7 @@ Claude can select these skills automatically, or you can invoke them directly:
 | `/syntwin:set-up-twin`              | Build or improve your twin from context the assistant can reach                  | Yes, after you review                                    |
 | `/syntwin:talk-to-twin`             | Talk to your twin in your 1:1                                                    | Only what you confirm                                    |
 | `/syntwin:review-conversations`     | Summarize visitor conversations, close knowledge gaps, give feedback, try a room | Yes, after you approve                                   |
+| `/syntwin:check-room`               | Have visitors you describe test a room and list what it needs                    | Only with approval                                       |
 | `/syntwin:remember-conversation`    | Save facts and decisions from a conversation or meeting                          | Yes, after you review                                    |
 | `/syntwin:prepare-contact-outreach` | Create personal room links and drafts without sending them                       | Yes                                                      |
 | `/syntwin:find-lookalike-prospects` | Find similar companies and people with Grow                                      | Yes, and runs on your provider account after you confirm |
