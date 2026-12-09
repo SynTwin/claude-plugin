@@ -31,24 +31,30 @@ See [SETUP.md](SETUP.md) for sign-in and workspace selection.
 
 Run `/syntwin:set-up-twin`, or ask: "Help me set up syntwin with you as my agent. Verify the connection, review what my twin should know, and agree how we hand over work and keep it up to date."
 
-The skill checks the workspace before writing, proposes knowledge and room changes, and reads saved changes back. New portrait and voice uploads currently happen in the app. The agent can check existing media and select it once ready. See [SETUP.md](SETUP.md#set-up-with-your-agent) for the full prompt and the routine for future updates.
+The skill checks the workspace before writing, proposes knowledge and room changes, and reads saved changes back. In assistants that show cards, such as Claude and ChatGPT, you accept the cloning declaration and upload a portrait or voice recording directly on the card your agent shows; in other clients, upload in the app. The agent can check existing media and select it once ready. See [SETUP.md](SETUP.md#set-up-with-your-agent) for the full prompt and the routine for future updates.
+
+## Example prompts
+
+- `Brief me on my unread syntwin conversations`
+- `What does my syntwin know about our pricing?`
+- `What should I teach my syntwin next?`
 
 ## Workflows
 
 Claude can select these skills automatically, or you can invoke them directly:
 
-| Skill                               | Use it to                                                                        | May write to syntwin                                     |
-| ----------------------------------- | -------------------------------------------------------------------------------- | -------------------------------------------------------- |
-| `/syntwin:set-up-twin`              | Build or improve your twin from context the assistant can reach                  | Yes, after you review                                    |
-| `/syntwin:talk-to-twin`             | Talk to your twin in your 1:1                                                    | Only what you confirm                                    |
-| `/syntwin:review-conversations`     | Summarize visitor conversations, close knowledge gaps, give feedback, try a room | Yes, after you approve                                   |
-| `/syntwin:check-room`               | Have visitors you describe test a room and list what it needs                    | Only with approval                                       |
-| `/syntwin:remember-conversation`    | Save facts and decisions from a conversation or meeting                          | Yes, after you review                                    |
-| `/syntwin:prepare-contact-outreach` | Create personal room links and drafts without sending them                       | Yes                                                      |
-| `/syntwin:find-lookalike-prospects` | Find similar companies and people with Grow                                      | Yes, and runs on your provider account after you confirm |
-| `/syntwin:set-up-automation`        | Send finished conversations to your own webhook                                  | Yes, after you review                                    |
-| `/syntwin:manage-connected-tools`   | Check HubSpot, Google Drive, DocuWare, and room MCP tools                        | Only with approval                                       |
-| `/syntwin:check-twin-health`        | Find stale, missing, or duplicate context                                        | Only with approval                                       |
+| Skill                               | Use it to                                                                            | May write to syntwin                                     |
+| ----------------------------------- | ------------------------------------------------------------------------------------ | -------------------------------------------------------- |
+| `/syntwin:set-up-twin`              | Build or improve your twin from context the assistant can reach                      | Yes, after you review                                    |
+| `/syntwin:talk-to-twin`             | Talk to your twin in your 1:1                                                        | Only what you confirm                                    |
+| `/syntwin:review-conversations`     | Summarize visitor conversations, close knowledge gaps, give feedback, try a room     | Yes, after you approve                                   |
+| `/syntwin:check-room`               | Have visitors you describe test a room and list what it needs                        | Only with approval                                       |
+| `/syntwin:remember-conversation`    | Save facts and decisions from a conversation or meeting                              | Yes, after you review                                    |
+| `/syntwin:prepare-contact-outreach` | Create personal room links and drafts without sending them                           | Yes                                                      |
+| `/syntwin:find-lookalike-prospects` | Find similar companies and people with Grow                                          | Yes, and runs on your provider account after you confirm |
+| `/syntwin:set-up-automation`        | Send finished conversations to your own webhook                                      | Yes, after you review                                    |
+| `/syntwin:manage-connected-tools`   | Check HubSpot, Salesforce, Google Drive, Notion, Gmail, DocuWare, and room MCP tools | Only with approval                                       |
+| `/syntwin:check-twin-health`        | Find stale, missing, or duplicate context                                            | Only with approval                                       |
 
 Claude resolves existing records before writing and never sends messages or outreach unless you approve the exact message. syntwin's tool annotations mark consequential changes for approval.
 

@@ -41,7 +41,7 @@ Run `/syntwin:set-up-twin` in Claude Code, or send this prompt in Claude, ChatGP
 
 The setup skill checks existing records, separates facts from behavioral instructions, and reviews who may use each source. It also helps your agent work through a person or conversation handed over from the app and save the updates you approve afterward.
 
-New portrait and voice uploads currently happen in the app, where you personally accept the cloning declaration. MCP does not yet return the consent ID your agent would need to finish a new upload. Your agent can check existing media and its processing and release status, then select ready media for your twin and rooms. A created media record does not mean processing has finished.
+In assistants that show cards, such as Claude and ChatGPT, you accept the cloning declaration and upload your portrait or voice recording directly on the card your agent shows. Your agent cannot accept the declaration for you. In clients without cards, upload in the app. Your agent can check existing media and its processing and release status, then select ready media for your twin and rooms. A created media record does not mean processing has finished.
 
 ## Keep your twin current
 
@@ -49,6 +49,6 @@ After a meeting or a decision, try:
 
 > Review what changed in this conversation and what my syntwin should learn. Check existing sources and people, show me the proposed updates, and save only what I approve. Tell me which questions or contradictions still need an answer.
 
-For work arriving from syntwin, choose **Hand over** on a person or conversation in the app and send its prepared prompt. Your agent reads the current records through MCP. After you decide the next action, ask it to save what the twin should know. Hand-off IDs expire after 30 minutes; create a fresh one if needed.
+For work arriving from syntwin, choose **Hand over** on a person or conversation in the app and send its prepared prompt. Your agent reads the current records through MCP. After you decide the next action, ask it to save what the twin should know.
 
 Agree when you want to do this. A connection or setup session alone does not create a background sync, a scheduled task, or permission to read your other chats or accounts.

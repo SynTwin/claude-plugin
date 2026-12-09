@@ -12,14 +12,14 @@
       "name": "syntwin",
       "source": "./",
       "displayName": "syntwin",
-      "version": "0.5.0",
+      "version": "0.5.1",
       "description": "Manage your digital twin from Claude Code and Cowork through syntwin's hosted MCP server.",
       "author": {
         "name": "SynTwin GmbH",
         "email": "info@syntwin.ai",
         "url": "https://syntwin.ai"
       },
-      "homepage": "https://syntwin.ai/docs/how-to/connect-claude-and-chatgpt/#claude-code-and-cowork",
+      "homepage": "https://syntwin.ai/docs/how-to/connect-claude/",
       "repository": "https://github.com/SynTwin/claude-plugin",
       "license": "MIT",
       "category": "productivity",
