@@ -9,7 +9,7 @@ You play the room's visitors, then judge the twin's replies with the criteria `g
 
 ## Process
 
-1. Find the room with `list_deployments`. Its chat must be on.
+1. Find the room with `list_deployments`. Its chat must be on and it must be open to visitors (`availability` `open`); a closed room refuses every check conversation, so ask the owner to open it, or to confirm the twin's name when `availability` is `twinUnnamed`, first.
 2. Read `get_room_check`: its `audiences`, the latest check's `questions`, and `criteria`. Without audiences, call `suggest_room_check_audiences` and read again until `suggestingAudiences` is false. Show the owner the audiences and let them change them; audiences the owner already named, such as in the request, replace them.
 3. Ask the latest check's questions again, each with its `followUpText` where it has one, so the owner sees what their changes fixed. Write new ones with the criteria only when there are none, the audiences changed, or the owner asks. Don't read the room's sources before writing them.
 4. Read what the twin has besides the conversation, once: the room's instructions with `get_deployment`, the twin's own with `get_twin_instructions`, and the owner's name, role and company with `get_profile`. The criteria count all of these as its instructions.
